@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import { FiCode, FiUser, FiCpu, FiChevronDown } from "react-icons/fi";
 import { useTheme } from "@/context/ThemeContext";
+import { FaLocationDot } from "react-icons/fa6";
 
 interface HeroProps {
   id: string;
@@ -199,51 +200,21 @@ export default function Hero({ id, setActiveSection }: HeroProps) {
             className="relative flex justify-center lg:justify-end"
           >
             <div className="relative w-full max-w-md">
-              {/* Ultra Clean Design */}
+              {/* Clean Image Container */}
               <motion.div
                 whileHover={{ scale: 1.005 }}
-                className={`relative aspect-[3/4] rounded-lg overflow-hidden border shadow-xl transition-colors duration-300 ${
-                  theme === "dark"
-                    ? "bg-gray-900 border-gray-800"
-                    : "bg-gray-100 border-gray-300"
+                className={`relative aspect-[3/4] overflow-hidden rounded-lg ${
+                  theme === "dark" ? "bg-gray-900/10" : "bg-gray-100/10"
                 }`}
               >
-                {/* Placeholder for image - replace with actual Image component */}
-                <div
-                  className={`w-full h-full flex items-center justify-center transition-colors duration-300 ${
-                    theme === "dark"
-                      ? "bg-gradient-to-br from-gray-800 to-gray-900"
-                      : "bg-gradient-to-br from-gray-200 to-gray-100"
-                  }`}
-                >
-                  <div
-                    className={`text-center transition-colors duration-300 ${
-                      theme === "dark" ? "text-gray-400" : "text-gray-600"
-                    }`}
-                  >
-                    <div
-                      className="w-32 h-32 rounded-full mx-auto mb-4 flex items-center justify-center shadow-2xl"
-                      style={{ backgroundColor: yellowColor }}
-                    >
-                      <span className="text-3xl font-bold text-black">EA</span>
-                    </div>
-                    <p className="text-lg font-medium">Emmanuel Asolo</p>
-                    <p
-                      className={`text-sm mt-2 transition-colors duration-300 ${
-                        theme === "dark" ? "text-gray-500" : "text-gray-500"
-                      }`}
-                    >
-                      AI & Data Science
-                    </p>
-                  </div>
-                </div>
-
+                {/* PNG Image with transparent background */}
                 <Image
-                  src="/emmanuel-photo.jpg"
+                  src="/emmanuel_asolo.png"
                   alt="Emmanuel Asolo"
                   fill
-                  className="object-cover"
+                  className="object-cover object-center "
                   priority
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 />
               </motion.div>
 
@@ -265,6 +236,10 @@ export default function Hero({ id, setActiveSection }: HeroProps) {
                 </div>
                 <div className="text-xs" style={{ color: yellowColor }}>
                   AI Research
+                </div>
+                <div className="flex items-center space-x-1 text-xs mt-1">
+                  <FaLocationDot className="text-red-500" />{" "}
+                  <p>United Kingdom</p>
                 </div>
               </motion.div>
 

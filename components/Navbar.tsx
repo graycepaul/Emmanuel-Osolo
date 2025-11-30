@@ -1,10 +1,16 @@
 "use client";
 import { motion, AnimatePresence } from "framer-motion";
-import { FiLinkedin, FiMail, FiMenu, FiX, FiSun, FiMoon } from "react-icons/fi";
+import {
+  FiLinkedin,
+  FiMail,
+  FiMenu,
+  FiX,
+  FiSun,
+  FiMoon,
+  FiPhone,
+} from "react-icons/fi";
 import { useState, useEffect } from "react";
 import { useTheme } from "@/context/ThemeContext";
-import { AiFillBulb } from "react-icons/ai";
-import { BsFillLightbulbFill } from "react-icons/bs";
 
 interface NavigationProps {
   sections: Array<{ id: string; name: string }>;
@@ -100,12 +106,25 @@ export default function Navigation({
               <motion.a
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.9 }}
-                href="mailto:e.asolo-2023@hull.ac.uk"
+                href="mailto:asoloemmanuelo@gmail.com"
                 style={{ backgroundColor: bgColor }}
                 className="p-2 rounded-lg hover:bg-[#BFA615] transition-colors"
                 aria-label="Send Email"
               >
                 <FiMail
+                  className="w-4 h-4 sm:w-5 sm:h-5"
+                  style={{ color: iconColor }}
+                />
+              </motion.a>
+              <motion.a
+                whileHover={{ scale: 1.1 }}
+                whileTap={{ scale: 0.9 }}
+                href="tel:+447466285811"
+                style={{ backgroundColor: bgColor }}
+                className="p-2 rounded-lg hover:bg-[#BFA615] transition-colors"
+                aria-label="Send Email"
+              >
+                <FiPhone
                   className="w-4 h-4 sm:w-5 sm:h-5"
                   style={{ color: iconColor }}
                 />
@@ -146,12 +165,12 @@ export default function Navigation({
                 } mode`}
               >
                 {theme === "dark" ? (
-                  <AiFillBulb
+                  <FiSun
                     className="w-4 h-4 sm:w-5 sm:h-5"
                     style={{ color: iconColor }}
                   />
                 ) : (
-                  <BsFillLightbulbFill
+                  <FiMoon
                     className="w-4 h-4 sm:w-5 sm:h-5"
                     style={{ color: iconColor }}
                   />
@@ -173,15 +192,9 @@ export default function Navigation({
                 } mode`}
               >
                 {theme === "dark" ? (
-                  <AiFillBulb
-                    className="w-5 h-5"
-                    style={{ color: iconColor }}
-                  />
+                  <FiSun className="w-5 h-5" style={{ color: iconColor }} />
                 ) : (
-                  <BsFillLightbulbFill
-                    className="w-5 h-5"
-                    style={{ color: iconColor }}
-                  />
+                  <FiMoon className="w-5 h-5" style={{ color: iconColor }} />
                 )}
               </motion.button>
 

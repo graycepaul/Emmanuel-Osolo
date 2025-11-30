@@ -1,5 +1,3 @@
-import { FiUsers, FiCpu, FiDatabase, FiCode, FiBook } from "react-icons/fi";
-
 export interface NavProps {
   id: string;
 }
@@ -17,6 +15,7 @@ export const experiences = [
   {
     role: "Postgraduate Taught Representative",
     company: "Hull University Students' Union (HUSU)",
+    location: "United Kingdom",
     period: "October 2025 - Present",
     description:
       "Elected as the official representative for all postgraduate taught students across the University of Hull (Hull and London campuses). Working closely with academic and student services to enhance postgraduate learning, inclusion, and well-being.",
@@ -29,62 +28,47 @@ export const experiences = [
       "Support postgraduate community development through events and academic-focused activities",
     ],
     type: "leadership",
-    icon: FiUsers,
+    logo: "/HUSU_Logo.png",
     industry: "Education & Leadership",
   },
   {
     role: "Team Lead - System Operation",
     company: "OfficeCare Limited",
+    location: "United Kingdom",
     period: "June 2025 - Present",
     description:
-      "Leading the operations team in rolling out new ways to run and maintain machines. Focus on tech side, software setup, firmware, sensors, and basic hardware checks.",
+      "Leading the operations team in maintenance of offices and large structures.",
     achievements: [
-      "Balance IT duties with team leadership in operations",
-      "Handle general IT tasks, machines, devices, and daily cleaning operations",
-      "Oversee IT systems, devices, and daily tech tasks",
-      "Train crew to use simple diagnostics, follow clear routines, and keep clean logs",
+      "Handle general tasks and train crew to follow clear routines",
+      "Balance duties with team leadership in cleaning and maintenance operations",
       "Ensure work safety, efficiency, and alignment with service targets",
     ],
     type: "tech",
-    icon: FiCpu,
+    logo: "/OfficeCare_logo.png",
     industry: "PropTech",
   },
   {
-    role: "Data Analyst",
+    role: "Data Analyst/Head of Operations",
     company: "Stechin Global Consult",
+    location: "Nigeria",
     period: "December 2019 - April 2025",
     description:
-      "Supported the migration of customer data from legacy systems across 12+ business areas to Salesforce, optimizing data accessibility and improving customer interactions.",
+      "Managed international client data operations and maintained data integrity to ensure rapid response times and optimal system performance. Enhanced customer service delivery and drove operational efficiency across the organization.",
     achievements: [
-      "Increased overall resource utilization by 20% through data optimization",
-      "Built comprehensive dashboards for inquiry, application, offer, and enrolment tracking",
-      "Implemented data quality checks and simple audit logs",
-      "Monitored company systems, servers, and networks with user support",
-      "Explored AI tools and open-source libraries for process improvement",
+      "Oversaw international client base management and data maintenance operations",
+      "Optimized system performance to ensure rapid response times and seamless client interactions",
+      "Enhanced team efficiency in customer service delivery and support operations",
+      "Drove operational improvements that contributed to organizational growth",
+      "Maintained data integrity and accessibility across all client operations",
     ],
     type: "data",
-    icon: FiDatabase,
+    logo: "/Academia.png",
     industry: "EdTech",
-  },
-  {
-    role: "Member Research Team",
-    company: "Osun State University",
-    period: "June 2018 - May 2019",
-    description:
-      "Research team member in the Department of Information and Communication Technology, contributing to academic research and laboratory operations.",
-    achievements: [
-      "Conducted experiments and simulations for research projects",
-      "Assisted in the supervision and monitoring of undergraduate students",
-      "Maintained and upgraded laboratory equipment and resources",
-      "Represented the Supervisor at research events, conferences, and workshops",
-    ],
-    type: "research",
-    icon: FiBook,
-    industry: "Academic Research",
   },
   {
     role: "Full-stack Software Engineer (Intern)",
     company: "BixBase Technology",
+    location: "Nigeria",
     period: "May 2017 - Present",
     description:
       "Full-time internship focusing on web application development and software engineering practices.",
@@ -95,12 +79,13 @@ export const experiences = [
       "Gained exposure to agile-style workflows through code reviews and team discussions",
     ],
     type: "development",
-    icon: FiCode,
+    logo: "/Bitxbase.png",
     industry: "Technology",
   },
   {
     role: "Web Developer (Internship)",
     company: "Eagles Institute of Technology",
+    location: "Nigeria",
     period: "2017",
     description:
       "Web development internship focusing on modern web technologies and frameworks.",
@@ -111,7 +96,7 @@ export const experiences = [
       "Worked with SQL/NoSQL databases for SOA and Microservices applications",
     ],
     type: "development",
-    icon: FiCode,
+    logo: "/orcid.png",
     industry: "Technology",
   },
 ];
@@ -123,17 +108,17 @@ export const getTypeColor = (
   if (theme === "light") {
     switch (type) {
       case "leadership":
-        return "bg-yellow-100 text-yellow-700 border-yellow-300";
+        return "bg-yellow-200 text-yellow-700 border-yellow-300";
       case "tech":
-        return "bg-blue-100 text-blue-700 border-blue-300";
+        return "bg-blue-200 text-blue-700 border-blue-300";
       case "data":
-        return "bg-green-100 text-green-700 border-green-300";
+        return "bg-green-200 text-green-700 border-green-300";
       case "research":
-        return "bg-purple-100 text-purple-700 border-purple-300";
+        return "bg-purple-200 text-purple-700 border-purple-300";
       case "development":
-        return "bg-cyan-100 text-cyan-700 border-cyan-300";
+        return "bg-cyan-200 text-cyan-700 border-cyan-300";
       default:
-        return "bg-gray-100 text-gray-700 border-gray-300";
+        return "bg-gray-200 text-gray-700 border-gray-300";
     }
   } else {
     // Dark mode (original styles)

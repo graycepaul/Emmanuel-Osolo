@@ -2,6 +2,8 @@
 import { experiences, getTypeColor, NavProps } from "@/app/data";
 import { motion } from "framer-motion";
 import { useTheme } from "@/context/ThemeContext";
+import Image from "next/image";
+import { FaLocationDot } from "react-icons/fa6";
 
 export default function Experience({ id }: NavProps) {
   const { theme } = useTheme();
@@ -65,7 +67,7 @@ export default function Experience({ id }: NavProps) {
                 }`}
               >
                 {/* Timeline Dot */}
-                <div className="absolute left-1/2 transform -translate-x-1/2 w-2 h-2 bg-yellow-500 rounded-full  shadow-lg z-10 hidden lg:block"></div>
+                <div className="absolute left-1/2 transform -translate-x-1/2 w-2 h-2 bg-yellow-500 rounded-full shadow-lg z-10 hidden lg:block"></div>
 
                 {/* Content Card */}
                 <div
@@ -83,13 +85,21 @@ export default function Experience({ id }: NavProps) {
                     {/* Header */}
                     <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between mb-4 gap-3 w-full">
                       <div className="flex items-start space-x-3 w-fit">
+                        {/* Company Logo */}
                         <div
                           className={`p-2 rounded-lg ${getTypeColor(
                             exp.type,
                             theme
-                          )} mt-1`}
+                          )} mt-1 flex items-center justify-center w-10 h-10`}
                         >
-                          <exp.icon className="w-4 h-4" />
+                          <div className="relative w-6 h-6">
+                            <Image
+                              src={exp.logo}
+                              alt={`${exp.company} logo`}
+                              fill
+                              className="object-contain"
+                            />
+                          </div>
                         </div>
                         <div>
                           <h3
@@ -99,9 +109,21 @@ export default function Experience({ id }: NavProps) {
                           >
                             {exp.role}
                           </h3>
-                          <p className="text-yellow-600 font-medium text-sm">
-                            {exp.company}
-                          </p>
+                          <div className=" flex flex-col  gap-1 sm:gap-3 mt-1">
+                            <p className="text-yellow-600 font-medium text-sm">
+                              {exp.company}
+                            </p>{" "}
+                            <span
+                              className={`text-xs px-2 py-1 rounded-full transition-colors duration-300 w-fit ${
+                                theme === "dark"
+                                  ? "text-gray-400 bg-gray-800/50"
+                                  : "text-gray-600 bg-gray-200"
+                              }`}
+                            >
+                              <FaLocationDot className="inline-block mr-1 mb-0.5 text-red-600 " />
+                              {exp.location}
+                            </span>
+                          </div>
                         </div>
                       </div>
                       <div className="flex flex-col items-end gap-2 min-w-fit">
