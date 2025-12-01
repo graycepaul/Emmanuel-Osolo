@@ -62,7 +62,7 @@ export const experiences = [
       "Maintained data integrity and accessibility across all client operations",
     ],
     type: "data",
-    logo: "/Academia.png",
+    logo: "/stechin.jpg",
     industry: "EdTech",
   },
   {
@@ -96,7 +96,7 @@ export const experiences = [
       "Worked with SQL/NoSQL databases for SOA and Microservices applications",
     ],
     type: "development",
-    logo: "/orcid.png",
+    logo: "/eagle.jpg",
     industry: "Technology",
   },
 ];
@@ -110,13 +110,13 @@ export const getTypeColor = (
       case "leadership":
         return "bg-yellow-200 text-yellow-700 border-yellow-300";
       case "tech":
-        return "bg-blue-200 text-blue-700 border-blue-300";
+        return "bg-white text-blue-700 border-blue-300";
       case "data":
         return "bg-green-200 text-green-700 border-green-300";
       case "research":
         return "bg-purple-200 text-purple-700 border-purple-300";
       case "development":
-        return "bg-cyan-200 text-cyan-700 border-cyan-300";
+        return "bg-gray-200/70 text-cyan-700 border-cyan-300";
       default:
         return "bg-gray-200 text-gray-700 border-gray-300";
     }
@@ -126,7 +126,7 @@ export const getTypeColor = (
       case "leadership":
         return "bg-yellow-400/10 text-yellow-400 border-yellow-400/20";
       case "tech":
-        return "bg-blue-400/10 text-blue-400 border-blue-400/20";
+        return "bg-white text-blue-400 border-blue-400/20";
       case "data":
         return "bg-green-400/10 text-green-400 border-green-400/20";
       case "research":
