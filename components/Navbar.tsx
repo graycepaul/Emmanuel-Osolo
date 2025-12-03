@@ -8,6 +8,7 @@ import {
   FiSun,
   FiMoon,
   FiPhone,
+  FiGithub,
 } from "react-icons/fi";
 import { useState, useEffect } from "react";
 import { useTheme } from "@/context/ThemeContext";
@@ -119,12 +120,12 @@ export default function Navigation({
               <motion.a
                 whileHover={{ scale: 1.1 }}
                 whileTap={{ scale: 0.9 }}
-                href="tel:+447466285811"
+                href="https://github.com/AsoloEmmanuel"
                 style={{ backgroundColor: bgColor }}
                 className="p-2 rounded-lg hover:bg-[#BFA615] transition-colors"
                 aria-label="Send Email"
               >
-                <FiPhone
+                <FiGithub
                   className="w-4 h-4 sm:w-5 sm:h-5"
                   style={{ color: iconColor }}
                 />

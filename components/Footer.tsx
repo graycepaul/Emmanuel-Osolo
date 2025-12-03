@@ -1,6 +1,6 @@
 "use client";
 import { motion } from "framer-motion";
-import { FiLinkedin, FiMail } from "react-icons/fi";
+import { FiLinkedin, FiMail, FiGithub, FiMapPin } from "react-icons/fi";
 import { useTheme } from "@/context/ThemeContext";
 
 export default function Footer() {
@@ -27,6 +27,30 @@ export default function Footer() {
           >
             Let&apos;s Build the Future Together
           </motion.h3>
+
+          {/* Location Badge */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.1 }}
+            className="inline-flex items-center justify-center space-x-2 mb-6"
+          >
+            <FiMapPin
+              className={`w-4 h-4 ${
+                theme === "dark" ? "text-yellow-500" : "text-yellow-600"
+              }`}
+            />
+            <span
+              className={`text-sm font-medium px-3 py-1 rounded-full transition-colors duration-300 ${
+                theme === "dark"
+                  ? "text-gray-300 bg-gray-800/60"
+                  : "text-gray-700 bg-gray-400/30"
+              }`}
+            >
+              Currently based in the United Kingdom
+            </span>
+          </motion.div>
+
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -38,6 +62,7 @@ export default function Footer() {
             Interested in collaborating on AI research or innovative projects?
             I&apos;m always open to discussing new opportunities.
           </motion.p>
+
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -46,23 +71,45 @@ export default function Footer() {
           >
             <motion.a
               whileHover={{ scale: 1.1, y: -5 }}
+              whileTap={{ scale: 0.95 }}
               href="https://linkedin.com/in/emmanuel-asolo-b197091b7"
+              target="_blank"
+              rel="noopener noreferrer"
               className={`p-3 rounded-full hover:bg-yellow-600 transition-colors duration-300 ${
                 theme === "dark" ? "bg-gray-800" : "bg-gray-400/50"
               }`}
+              aria-label="LinkedIn Profile"
             >
               <FiLinkedin className="w-6 h-6" />
             </motion.a>
+
             <motion.a
               whileHover={{ scale: 1.1, y: -5 }}
+              whileTap={{ scale: 0.95 }}
+              href="https://github.com/AsoloEmmanuel"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`p-3 rounded-full hover:bg-yellow-600 transition-colors duration-300 ${
+                theme === "dark" ? "bg-gray-800" : "bg-gray-400/50"
+              }`}
+              aria-label="GitHub Profile"
+            >
+              <FiGithub className="w-6 h-6" />
+            </motion.a>
+
+            <motion.a
+              whileHover={{ scale: 1.1, y: -5 }}
+              whileTap={{ scale: 0.95 }}
               href="mailto:e.asolo-2023@hull.ac.uk"
               className={`p-3 rounded-full hover:bg-yellow-600 transition-colors duration-300 ${
                 theme === "dark" ? "bg-gray-800 " : "bg-gray-400/50"
               }`}
+              aria-label="Send Email"
             >
               <FiMail className="w-6 h-6" />
             </motion.a>
           </motion.div>
+
           <motion.p
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
