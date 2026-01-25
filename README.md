@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Emmanuel Asolo — Portfolio Website (Client Project)
 
-## Getting Started
+A professional portfolio website built for a client to showcase personal brand, background, and work.
 
-First, run the development server:
+🌐 **Live Site:** https://emmanuel-asolo.vercel.app/
+
+---
+
+## Overview
+
+This project is a **client portfolio website** built to present information in a clean, simple, and professional manner.
+
+The goal was to deliver:
+
+- A clear personal brand presentation
+- A responsive layout across devices
+- Easy navigation and readability
+- A maintainable frontend codebase
+
+This is a **frontend-only application** with no backend or dynamic data.
+
+---
+
+## What This Project Demonstrates
+
+- Translating client requirements into a functional UI
+- Building and deploying a real client-facing website
+- Responsive layout implementation
+- Clean component and page structure
+- Production deployment using Vercel
+
+---
+
+## Tech Stack
+
+- **Next.js**
+- **JavaScript**
+- **Tailwind CSS**
+- **Vercel** (deployment)
+
+---
+
+## Screenshots
+
+> Screenshots are stored in `/public/screenshots/`
+
+![Homepage](./public/screenshots/home.png)
+![About Section](./public/screenshots/about.png)
+![Mobile View](./public/screenshots/mobile.png)
+
+---
+
+## Local Development
+
+To run this project locally:
 
 ```bash
+git clone https://github.com/graycepaul/Emmanuel-Asolo.git
+cd Emmanuel-Asolo
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
